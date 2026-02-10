@@ -1,0 +1,72 @@
+{
+  "book_id": "postwar-existentialist-stream-of-consciousness-spiritual-seeking",
+  "title": "The Hum Between the Ribs",
+  "tagline": "A veteran haunted by the silence of war searches for meaning in the chaotic streets of postwar Paris, where every encounter is a fragment of a broken self.",
+  "target_words": 67412,
+  "actual_words": 67412,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Haunting Legacy of War",
+    "The Search for Meaning in a Fragmented World",
+    "Alienation and Urban Anonymity",
+    "The Inner Landscape of Trauma"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Greasy Weep of the Gare du Nord",
+      "words": 6128
+    },
+    {
+      "ch": 2,
+      "title": "A Blue-Grey Symphony of Argument",
+      "words": 6128
+    },
+    {
+      "ch": 3,
+      "title": "The Scraping of a Different Dawn",
+      "words": 6128
+    },
+    {
+      "ch": 4,
+      "title": "Velocity on the Hammered Lead",
+      "words": 6128
+    },
+    {
+      "ch": 5,
+      "title": "The Hum Between the Ribs",
+      "words": 6128
+    },
+    {
+      "ch": 6,
+      "title": "A Key of Incurious Contempt",
+      "words": 6128
+    },
+    {
+      "ch": 7,
+      "title": "The Gelid Silence of an Aquarium",
+      "words": 6128
+    },
+    {
+      "ch": 8,
+      "title": "A Fever of Tarnished Silver",
+      "words": 6128
+    },
+    {
+      "ch": 9,
+      "title": "A Shard of Northern Grit",
+      "words": 6128
+    },
+    {
+      "ch": 10,
+      "title": "Specimens on Black Velvet",
+      "words": 6128
+    },
+    {
+      "ch": 11,
+      "title": "The Vacuum Where Sound Dies",
+      "words": 6128
+    }
+  ]
+}
